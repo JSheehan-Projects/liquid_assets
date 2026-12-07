@@ -207,7 +207,7 @@ def main():
         uploaded_file = st.file_uploader("Override default chat log (.txt)", type=["txt"])
     
     # Define the default path based on your folder structure
-    default_file_path = "data/20261017 - WhatsApp Chat with Pints only, no chat 🍻.txt"
+    default_file_path = "data/20261207 - WhatsApp Chat with Pints only, no chat 🍻.txt"
     content = None
     
     # Logic to handle the hidden upload override vs the default file
